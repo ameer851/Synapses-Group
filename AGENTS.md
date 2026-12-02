@@ -2,4 +2,4 @@
 - Write Nitro production output to `dist/` because Lovable preview checks consume that directory.
 - Resolve the `@` Vite alias to `src/` from `import.meta.url` so OJ resolves route imports consistently.
 - Import Tailwind through `tailwindcss/index.css` so the preview uses the CSS entry rather than the package's JavaScript entry.
-- Keep `/index` as a redirect to `/` so file-style homepage links reach the canonical home page.
+- Keep `src/routes/index.tsx` as the sole route for `/` to prevent duplicate homepage route conflicts.

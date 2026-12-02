@@ -6,7 +6,7 @@
 - [x] Fix preview import and stylesheet resolution; verify all routes, metadata, and assets.
 - [x] Run the required package security update and confirm the project remains green.
 - [x] Report deployment and infrastructure items that remain outside this code change.
-- [ ] Redirect `/index` to the homepage to prevent direct-link 404s.
+- [ ] Publish the site so its public address serves the homepage; waiting for user approval.
 
 ## External handoff (requires account access)
 
