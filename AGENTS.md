@@ -3,3 +3,4 @@
 - Resolve the `@` Vite alias to `src/` from `import.meta.url` so OJ resolves route imports consistently.
 - Import Tailwind through `tailwindcss/index.css` so the preview uses the CSS entry rather than the package's JavaScript entry.
 - Keep `src/routes/index.tsx` as the sole route for `/` to prevent duplicate homepage route conflicts.
+- Redirect `/index` from the root route before rendering the fallback, keeping the homepage as the sole content route.
