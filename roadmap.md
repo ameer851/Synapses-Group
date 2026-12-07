@@ -6,10 +6,11 @@
 - [x] Fix preview import and stylesheet resolution; verify all routes, metadata, and assets.
 - [x] Run the required package security update and confirm the project remains green.
 - [x] Report deployment and infrastructure items that remain outside this code change.
-- [ ] Verify Vercel serves the homepage at its public address and redirects `/index` to `/`.
+- [x] Verify the local preview serves the homepage, redirects `/index` to `/`, and keeps unknown pages at 404.
 
 ## External handoff (requires account access)
 
+- [ ] Verify the Vercel deployment serves the homepage and redirects `/index` to `/` at the public address.
 - [ ] Confirm the apex is primary and `www` redirects to it.
 - [ ] Verify the domain in Google Search Console, submit the sitemap, and request indexing for five URLs.
 - [ ] Remove the obsolete Google verification TXT record while keeping the active record.
