@@ -7,6 +7,7 @@
 - [x] Run the required package security update and confirm the project remains green.
 - [x] Report deployment and infrastructure items that remain outside this code change.
 - [x] Verify the local preview serves the homepage, redirects `/index` to `/`, and keeps unknown pages at 404.
+- [x] Configure Nitro to emit Vercel's deployment artifact on Vercel while keeping local preview output in `dist/`.
 
 ## External handoff (requires account access)
 

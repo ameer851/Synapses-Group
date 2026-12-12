@@ -7,17 +7,20 @@ import tsConfigPaths from "vite-tsconfig-paths";
 import { nitro } from "nitro/vite";
 
 const sourceDirectory = fileURLToPath(new URL("./src", import.meta.url));
+const isVercelBuild = process.env["VERCEL"] === "1";
 
 export default defineConfig({
   plugins: [
     tanstackStart(),
     nitro({
       preset: "vercel",
-      output: {
-        dir: "dist",
-        serverDir: "dist/functions/__server.func",
-        publicDir: "dist/static/{{ baseURL }}",
-      },
+      ...(!isVercelBuild && {
+        output: {
+          dir: "dist",
+          serverDir: "dist/functions/__server.func",
+          publicDir: "dist/static/{{ baseURL }}",
+        },
+      }),
     }),
     viteReact(),
     tailwindcss(),
