@@ -4,7 +4,7 @@ import { Header } from "@/components/brand/Header";
 import { Footer } from "@/components/brand/Footer";
 import { Ticker } from "@/components/brand/Ticker";
 import { NodeMark } from "@/components/brand/NodeMark";
-import { NeuralPulseCanvas } from "@/components/brand/NeuralPulseCanvas";
+import { LogoFull } from "@/components/brand/LogoFull";
 import { entities } from "@/data/entities";
 import { ArrowRight, ChevronDown, Mail } from "lucide-react";
 
@@ -40,7 +40,7 @@ function Hero() {
     <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 opacity-[0.04]"><NodeMark size={520} bright /></div>
     <div className="relative mx-auto max-w-5xl px-6 pt-16 pb-20 text-center md:pt-28 md:pb-36">
       <div className="animate-fade-up font-mono text-[0.62rem] uppercase tracking-[0.35em] text-dim">Synapses Group · Diversified Holding Company · Est. 2026</div>
-      <div className="mt-6 flex justify-center animate-fade-up max-sm:hidden md:mt-10" style={{ animationDelay: "0.1s" }}><NeuralPulseCanvas /></div>
+      <div className="mt-6 flex justify-center animate-fade-up max-sm:hidden md:mt-10" style={{ animationDelay: "0.1s" }}><LogoFull width={620} /></div>
       <h1 className="mx-auto mt-6 max-w-4xl text-4xl font-semibold tracking-tight text-light md:mt-10 md:text-7xl animate-fade-up" style={{ animationDelay: "0.2s" }}><span className="sr-only">Synapses Group — </span>Build. <span className="font-serif italic text-silver">Acquire.</span> Compound.</h1>
       <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-silver md:text-xl animate-fade-up" style={{ animationDelay: "0.3s" }}>Synapses Group builds, acquires, and compounds exceptional businesses across technology, energy, infrastructure, media, bio, and continuity.</p>
       <div className="mt-7 flex flex-wrap justify-center gap-3 animate-fade-up md:mt-10" style={{ animationDelay: "0.4s" }}><a href="#architecture" className="inline-flex items-center gap-2 bg-light px-7 py-3 text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-background transition-opacity hover:opacity-90">Explore Synapses <ChevronDown className="h-3.5 w-3.5" /></a><a href="#contact" className="inline-flex items-center border border-ghost px-7 py-3 text-[0.7rem] uppercase tracking-[0.2em] text-silver transition-colors hover:border-dim hover:text-light">Contact</a></div>

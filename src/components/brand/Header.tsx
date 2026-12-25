@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { BurstMark } from "./BurstMark";
+import { NodeMark } from "./NodeMark";
 import { Menu, X } from "lucide-react";
 
 const navItems = [
@@ -15,9 +15,7 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
         <Link to="/" className="flex items-center gap-3" onClick={() => setOpen(false)} aria-label="Synapses Group home">
-          <div className="relative flex h-12 w-12 items-center justify-center overflow-hidden">
-            <BurstMark size={64} className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
-          </div>
+          <NodeMark size={48} bright className="synapses-pulse" />
           <span className="hidden flex-col leading-none sm:flex">
             <span className="text-[0.9rem] font-semibold uppercase tracking-[0.32em] text-light">Synapses</span>
             <span className="mt-1 text-[0.52rem] uppercase tracking-[0.4em] text-silver/70">Group</span>

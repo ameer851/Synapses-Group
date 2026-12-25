@@ -50,7 +50,7 @@ export const Route = createRootRoute({
           "name": "Synapses Group",
           "legalName": "Synapses Group, Inc.",
           "url": "https://synapsesgroup.co",
-          "logo": "https://synapsesgroup.co/og-image.png",
+          "logo": "https://synapsesgroup.co/synapses-network.png",
           "description": "Synapses Group is a diversified holding company that builds, acquires, and compounds exceptional businesses across technology, energy, infrastructure, media, bio, and continuity.",
           "foundingDate": "2026",
           "founder": [{ "@type": "Person", "name": "Ali Abubakar" }],
@@ -67,7 +67,7 @@ export const Route = createRootRoute({
       },
     ],
     links: [
-      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+      { rel: "icon", type: "image/png", href: "/synapses-network.png" },
       { rel: "stylesheet", href: appCss },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
